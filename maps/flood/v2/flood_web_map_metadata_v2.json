@@ -1,0 +1,231 @@
+{
+  "project": "ManiGuard AI",
+  "model": "ManiGuard Flood RF V2",
+  "web_map_version": "2.0",
+  "source_mapping_version": "2.0",
+  "purpose": "Research and educational visualization only",
+  "source_crs": "EPSG:32646",
+  "source_resolution_m": 90,
+  "source_orientation": "south_up",
+  "source_width": 1985,
+  "source_height": 2297,
+  "source_valid_pixels": 2760437,
+  "web_crs": "EPSG:3857",
+  "web_orientation": "north_up",
+  "web_width": 1994,
+  "web_height": 2315,
+  "web_projected_pixel_spacing_m": 99.41271039304395,
+  "web_affine_transform": [
+    99.41271039304395,
+    0.0,
+    10349661.274024963,
+    0.0,
+    -99.41271039304395,
+    2962784.5517662694
+  ],
+  "web_projected_bounds": [
+    10349661.274024963,
+    2732644.1272063726,
+    10547890.218548693,
+    2962784.5517662694
+  ],
+  "leaflet_bounds": [
+    [
+      23.829487382892502,
+      92.97258907916543
+    ],
+    [
+      25.70657821602538,
+      94.75330998537089
+    ]
+  ],
+  "web_valid_pixels": 2756187,
+  "web_transparent_pixels": 1859923,
+  "resampling": "nearest",
+  "image_format": "RGBA PNG",
+  "nodata_class": 0,
+  "nodata_alpha": 0,
+  "valid_alpha": 255,
+  "historical_observations": 1784,
+  "historical_events": 27,
+  "historical_period": "2002-2018",
+  "layers": {
+    "susceptibility": {
+      "title": "Relative flood susceptibility",
+      "url": "/maps/flood/v2/flood_susceptibility_v2.png",
+      "colors": {
+        "1": "#eff3ff",
+        "2": "#bdd7e7",
+        "3": "#6baed6",
+        "4": "#3182bd",
+        "5": "#08519c"
+      },
+      "class_names": [
+        "very_low",
+        "low",
+        "moderate",
+        "high",
+        "very_high"
+      ],
+      "class_edges": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "class_interval_rule": "lower_inclusive_upper_exclusive_except_final",
+      "distribution": [
+        {
+          "class": 1,
+          "source_pixels": 1032674,
+          "source_percent": 37.409801419123134,
+          "web_pixels": 1030484,
+          "web_percent": 37.388029186698866,
+          "difference_percentage_points": -0.021772232424268623
+        },
+        {
+          "class": 2,
+          "source_pixels": 996338,
+          "source_percent": 36.093488096268814,
+          "web_pixels": 995680,
+          "web_percent": 36.12527016490535,
+          "difference_percentage_points": 0.031782068636537986
+        },
+        {
+          "class": 3,
+          "source_pixels": 683445,
+          "source_percent": 24.758579891517176,
+          "web_pixels": 682118,
+          "web_percent": 24.748611034011844,
+          "difference_percentage_points": -0.009968857505331385
+        },
+        {
+          "class": 4,
+          "source_pixels": 40401,
+          "source_percent": 1.4635726154953002,
+          "web_pixels": 40343,
+          "web_percent": 1.4637250665502741,
+          "difference_percentage_points": 0.00015245105497396771
+        },
+        {
+          "class": 5,
+          "source_pixels": 7579,
+          "source_percent": 0.2745579775955763,
+          "web_pixels": 7562,
+          "web_percent": 0.27436454783365566,
+          "difference_percentage_points": -0.00019342976192066041
+        }
+      ]
+    },
+    "applicability": {
+      "title": "Flood model applicability",
+      "url": "/maps/flood/v2/flood_applicability_v2.png",
+      "colors": {
+        "1": "#2166ac",
+        "2": "#67a9cf",
+        "3": "#d1d5db",
+        "4": "#ef8a62",
+        "5": "#b2182b"
+      },
+      "class_names": {
+        "1": "strongest_relative_support",
+        "2": "moderate_relative_support",
+        "3": "limited_geographic_support",
+        "4": "environmental_extrapolation",
+        "5": "extreme_environmental_novelty"
+      },
+      "class_rules": {
+        "1": "within_all_ranges AND multivariate_class_1 AND both_classes_within_5km",
+        "2": "within_all_ranges AND multivariate_class_1 AND both_classes_within_10km AND NOT both_classes_within_5km",
+        "3": "within_all_ranges AND multivariate_class_1 AND NOT both_classes_within_10km",
+        "4": "outside_any_range OR elevated_novelty, excluding extreme_novelty",
+        "5": "extreme_multivariate_novelty"
+      },
+      "distribution": [
+        {
+          "class": 1,
+          "source_pixels": 202876,
+          "source_percent": 7.3494160526032655,
+          "web_pixels": 202159,
+          "web_percent": 7.33473454449934,
+          "difference_percentage_points": -0.014681508103925545
+        },
+        {
+          "class": 2,
+          "source_pixels": 19221,
+          "source_percent": 0.6963027955356343,
+          "web_pixels": 19151,
+          "web_percent": 0.6948367436607168,
+          "difference_percentage_points": -0.001466051874917551
+        },
+        {
+          "class": 3,
+          "source_pixels": 22854,
+          "source_percent": 0.8279123921321152,
+          "web_pixels": 22767,
+          "web_percent": 0.8260324861847181,
+          "difference_percentage_points": -0.0018799059473970647
+        },
+        {
+          "class": 4,
+          "source_pixels": 556354,
+          "source_percent": 20.15456248412842,
+          "web_pixels": 555132,
+          "web_percent": 20.141303910075766,
+          "difference_percentage_points": -0.01325857405265296
+        },
+        {
+          "class": 5,
+          "source_pixels": 1959132,
+          "source_percent": 70.97180627560057,
+          "web_pixels": 1956978,
+          "web_percent": 71.00309231557947,
+          "difference_percentage_points": 0.031286039978894564
+        }
+      ]
+    }
+  },
+  "recommended_opacity": 0.75,
+  "research_mapping_approved": true,
+  "applicability_display_required": true,
+  "operational_use_approved": false,
+  "probability_calibrated": false,
+  "validated_confidence": false,
+  "real_time_forecast": false,
+  "official_warning_system": false,
+  "independent_external_validation": false,
+  "production_ready": false,
+  "location_query_endpoint": "/api/flood/susceptibility",
+  "location_query_authority": "Original scientific GeoTIFF rasters",
+  "web_overlays_authoritative": false,
+  "limitations": [
+    "Historical observations are geographically concentrated.",
+    "Satellite non-detection does not establish flood absence.",
+    "Susceptibility scores are not calibrated probabilities.",
+    "Applicability is not validated predictive confidence.",
+    "Classes 4 and 5 indicate environmental extrapolation.",
+    "Low susceptibility does not establish geographic safety.",
+    "The model uses static environmental predictors.",
+    "Independent external validation remains unavailable."
+  ],
+  "website_requirements": [
+    "Display susceptibility and applicability together.",
+    "Clearly identify extrapolated areas.",
+    "Display research-only disclaimers.",
+    "Do not present scores as flood probabilities.",
+    "Do not generate official flood warnings.",
+    "Preserve the existing landslide model."
+  ],
+  "disclaimer": "Research and educational visualization only. Scores are uncalibrated relative flood susceptibility, not flood probabilities, real-time forecasts or official warnings. Applicability is not validated predictive confidence. Low susceptibility does not establish safety.",
+  "source_sha256": {
+    "manipur_flood_susceptibility_classes_v2.tif": "3fc393ab912b37f1b4236fd38438a737d0c41db880a2eb28857bfd956bb62e8a",
+    "flood_combined_applicability_v1.tif": "a1e296a78fe533c3e1be6b76ed8f78d49270f9e9402f5d51a9977960d31da876",
+    "flood_research_mapping_approval_v2.json": "81f4a96366681d009f8549e21a4ddf73da90710d4464bbbc5ac252a2b3606ecf"
+  },
+  "output_sha256": {
+    "flood_susceptibility_v2.png": "91e858245fa42bf943b7d7cc482be474889d3690c1d1a89ddcfc3cd0c3e48bfa",
+    "flood_applicability_v2.png": "34e9367151437a81fac4ea111d4c127965b2769ae3560a164d25536609cbcc51"
+  }
+}
